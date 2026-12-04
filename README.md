@@ -11,6 +11,10 @@
   <a href="mailto:chandrakummetha8121@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
+<p align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer coding" width="320">
+</p>
+
 ---
 
 ## 👨‍💻 About
@@ -58,5 +62,9 @@ Full-stack application that extracts skills from a resume, searches job portals,
 
 - 🔌 Contributing to MCP support in LangChain4j and Spring AI
 - 📚 Learning Spring microservices
+
+<p align="center">
+  <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Coding" width="260">
+</p>
 
 <p align="center"><i>🤝 Open to collaboration and Java backend opportunities.</i></p>
