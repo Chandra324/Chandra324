@@ -1,42 +1,51 @@
-# Chandra Sekhar Reddy Kummetha
+<h1 align="center">Chandra Sekhar Reddy Kummetha</h1>
 
-**Java backend developer | Spring Boot | Open-source contributor**
-Based in India
+<p align="center">
+  <b>Java Backend Developer</b> · Spring Boot · Open-Source Contributor<br>
+  India
+</p>
 
-I build backend services and web applications with Java and the Spring ecosystem, and I contribute fixes and features to open-source projects in the Java and AI-engineering space.
+<p align="center">
+  <a href="https://www.linkedin.com/in/chandra-sekhar-reddy-51b812220"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.medium.com/chandrakummetha"><img alt="Medium" src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white"></a>
+  <a href="mailto:chandrakummetha8121@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chandra-sekhar-reddy-51b812220)
-[![Medium](https://img.shields.io/badge/Medium-000000?style=flat&logo=medium&logoColor=white)](https://www.medium.com/chandrakummetha)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:chandrakummetha8121@gmail.com)
+---
+
+## About
+
+I build backend services and web applications with Java and the Spring ecosystem. Alongside my own projects, I contribute bug fixes and features to open-source projects in the Java and AI-engineering space, with a current focus on the Model Context Protocol (MCP) and LLM tooling on the JVM.
 
 ## Open-source contributions
 
-| Project | Contribution | Status |
-|---|---|---|
-| [LangChain4j](https://github.com/langchain4j/langchain4j) | [#7431](https://github.com/langchain4j/langchain4j/pull/7431) Support the MCP Tasks extension in the MCP client: advertises `io.modelcontextprotocol/tasks`, polls `tasks/get` and cancels with `tasks/cancel` (related to [#7394](https://github.com/langchain4j/langchain4j/issues/7394)) | Open |
-| [LangChain4j](https://github.com/langchain4j/langchain4j) | [#7230](https://github.com/langchain4j/langchain4j/pull/7230) Send an empty object schema for Ollama tools without parameters | Open |
-| [Spring AI](https://github.com/spring-projects/spring-ai) | [#7529](https://github.com/spring-projects/spring-ai/pull/7529) Send JSON-RPC errors from MCP server transports | Open |
-| [Camunda](https://github.com/camunda/camunda) | [#71485](https://github.com/camunda/camunda/pull/71485) Initialize the output collection when an ad-hoc sub-process starts via a start instruction | Open |
-| [Axelix](https://github.com/axelixlabs/axelix) | [#2143](https://github.com/axelixlabs/axelix/pull/2143) Fail the build when deprecated code outlives the compatibility window | Merged |
+Contributions to widely used Java projects. Each links to the pull request.
 
-## Tech stack
-
-- **Languages:** Java, JavaScript
-- **Backend:** Spring Boot, Spring Framework, REST APIs, MySQL
-- **Messaging and cloud:** Apache Kafka, Azure
-- **Frontend:** React, Redux, HTML, CSS, Bootstrap
-- **Tools:** Git, Maven
+| Project | Pull request | Area | Status |
+|---|---|---|---|
+| [Axelix](https://github.com/axelixlabs/axelix) | [#2143](https://github.com/axelixlabs/axelix/pull/2143) Fail the build when deprecated code outlives the compatibility window | Build tooling | ![Merged](https://img.shields.io/badge/-Merged-8250df?style=flat-square) |
+| [LangChain4j](https://github.com/langchain4j/langchain4j) | [#7431](https://github.com/langchain4j/langchain4j/pull/7431) Support the MCP Tasks extension in the MCP client (related to [#7394](https://github.com/langchain4j/langchain4j/issues/7394)) | MCP client | ![Open](https://img.shields.io/badge/-Open-2da44e?style=flat-square) |
+| [LangChain4j](https://github.com/langchain4j/langchain4j) | [#7230](https://github.com/langchain4j/langchain4j/pull/7230) Send an empty object schema for Ollama tools without parameters | Ollama integration | ![Open](https://img.shields.io/badge/-Open-2da44e?style=flat-square) |
+| [Spring AI](https://github.com/spring-projects/spring-ai) | [#7529](https://github.com/spring-projects/spring-ai/pull/7529) Send JSON-RPC errors from MCP server transports | MCP server | ![Open](https://img.shields.io/badge/-Open-2da44e?style=flat-square) |
+| [Camunda](https://github.com/camunda/camunda) | [#71485](https://github.com/camunda/camunda/pull/71485) Initialize the output collection when an ad-hoc sub-process starts via a start instruction | Workflow engine | ![Open](https://img.shields.io/badge/-Open-2da44e?style=flat-square) |
 
 ## Featured projects
 
-- [AI-Resume-Analyzer](https://github.com/Chandra324/AI-Resume-Analyzer): full-stack app that extracts skills from a resume, searches job portals, scores each job against the profile and drafts a tailored cover letter.
-- [spring-boot-azure-kafka-toolkit](https://github.com/Chandra324/spring-boot-azure-kafka-toolkit): Spring Boot 3 starter for Kafka and Azure Event Hub with retryable consumers, dead-letter routing and an Actuator health probe.
+**[Spring Boot Azure Kafka & Event Hub Toolkit](https://github.com/Chandra324/spring-boot-azure-kafka-toolkit)**
+Spring Boot 3 starter for Apache Kafka and Azure Event Hub. Provides retryable consumer error handling with dead-letter routing, validated configuration properties and an optional Actuator health probe.
 
-## Currently
+**[AI Resume Analyzer](https://github.com/Chandra324/AI-Resume-Analyzer)**
+Full-stack application that extracts skills from a resume, searches job portals, scores each job against the profile and drafts a tailored cover letter.
 
-Learning Spring microservices and deepening my work on MCP and LLM tooling in Java.
+## Tech stack
 
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=Chandra324&show_icons=true&hide_border=true&count_private=true)](https://github.com/Chandra324)
+| | |
+|---|---|
+| **Languages** | ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| **Backend** | ![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![REST](https://img.shields.io/badge/-REST%20APIs-009688?style=flat-square) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
+| **Messaging & cloud** | ![Kafka](https://img.shields.io/badge/-Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) ![Azure](https://img.shields.io/badge/-Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Redux](https://img.shields.io/badge/-Redux-764ABC?style=flat-square&logo=redux&logoColor=white) ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
+| **Tools** | ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) ![Maven](https://img.shields.io/badge/-Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white) |
 
 ## Contribution activity
 
@@ -45,6 +54,9 @@ Learning Spring microservices and deepening my work on MCP and LLM tooling in Ja
   <img alt="Contribution graph" src="https://raw.githubusercontent.com/Chandra324/Chandra324/output/github-contribution-grid-snake.svg">
 </picture>
 
-[![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Chandra324&theme=github-compact&hide_border=true&area=true)](https://github.com/Chandra324)
+## Currently
 
-[![Streak stats](https://streak-stats.demolab.com?user=Chandra324&hide_border=true)](https://github.com/Chandra324)
+- Contributing to MCP support in LangChain4j and Spring AI
+- Learning Spring microservices
+
+<p align="center"><i>Open to collaboration and Java backend opportunities.</i></p>
