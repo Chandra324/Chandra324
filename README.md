@@ -37,3 +37,14 @@ I build backend services and web applications with Java and the Spring ecosystem
 Learning Spring microservices and deepening my work on MCP and LLM tooling in Java.
 
 [![GitHub stats](https://github-readme-stats.vercel.app/api?username=Chandra324&show_icons=true&hide_border=true&count_private=true)](https://github.com/Chandra324)
+
+## Contribution activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Chandra324/Chandra324/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Contribution graph" src="https://raw.githubusercontent.com/Chandra324/Chandra324/output/github-contribution-grid-snake.svg">
+</picture>
+
+[![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Chandra324&theme=github-compact&hide_border=true&area=true)](https://github.com/Chandra324)
+
+[![Streak stats](https://streak-stats.demolab.com?user=Chandra324&hide_border=true)](https://github.com/Chandra324)
