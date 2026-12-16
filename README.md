@@ -23,15 +23,29 @@ I build backend services and web applications with Java and the Spring ecosystem
 
 ## 🚀 Open-source contributions
 
-Contributions to widely used Java projects. Each links to the pull request.
+Bug fixes and features across Java, AI-tooling and workflow projects. Each links to the pull request; two have been merged into Axelix so far.
 
 | Project | Pull request | Area | Status |
 |---|---|---|---|
+| ✅ [Axelix](https://github.com/axelixlabs/axelix) | [#2170](https://github.com/axelixlabs/axelix/pull/2170) Fail the build when a `@Nullable` outlives the compatibility window | Build tooling | ![Merged](https://img.shields.io/badge/-Merged-8250df?style=flat-square) |
 | ✅ [Axelix](https://github.com/axelixlabs/axelix) | [#2143](https://github.com/axelixlabs/axelix/pull/2143) Fail the build when deprecated code outlives the compatibility window | Build tooling | ![Merged](https://img.shields.io/badge/-Merged-8250df?style=flat-square) |
-| 🔧 [LangChain4j](https://github.com/langchain4j/langchain4j) | [#7431](https://github.com/langchain4j/langchain4j/pull/7431) Support the MCP Tasks extension in the MCP client (related to [#7394](https://github.com/langchain4j/langchain4j/issues/7394)) | MCP client | ![Open](https://img.shields.io/badge/-Open-2da44e?style=flat-square) |
+| 🔧 [LangChain4j](https://github.com/langchain4j/langchain4j) | [#7431](https://github.com/langchain4j/langchain4j/pull/7431) Support the MCP Tasks extension in the MCP client | MCP client | ![Open](https://img.shields.io/badge/-Open-2da44e?style=flat-square) |
 | 🔧 [LangChain4j](https://github.com/langchain4j/langchain4j) | [#7230](https://github.com/langchain4j/langchain4j/pull/7230) Send an empty object schema for Ollama tools without parameters | Ollama integration | ![Open](https://img.shields.io/badge/-Open-2da44e?style=flat-square) |
 | 🍃 [Spring AI](https://github.com/spring-projects/spring-ai) | [#7529](https://github.com/spring-projects/spring-ai/pull/7529) Send JSON-RPC errors from MCP server transports | MCP server | ![Open](https://img.shields.io/badge/-Open-2da44e?style=flat-square) |
+| 🍃 [Spring AI](https://github.com/spring-projects/spring-ai) | [#7558](https://github.com/spring-projects/spring-ai/pull/7558) Handle duplicate expanded queries in `RetrievalAugmentationAdvisor` | RAG | ![Open](https://img.shields.io/badge/-Open-2da44e?style=flat-square) |
+| 🍃 [Spring AI](https://github.com/spring-projects/spring-ai) | [#7556](https://github.com/spring-projects/spring-ai/pull/7556) Preserve retrieval order in `ConcatenationDocumentJoiner` | RAG | ![Open](https://img.shields.io/badge/-Open-2da44e?style=flat-square) |
+| 🍃 [Spring AI](https://github.com/spring-projects/spring-ai) | [#7554](https://github.com/spring-projects/spring-ai/pull/7554) Preserve tool order in `ModernToolCallbackConverterAutoConfiguration` | Tool calling | ![Open](https://img.shields.io/badge/-Open-2da44e?style=flat-square) |
+| 🔐 [Keycloak](https://github.com/keycloak/keycloak) | [#55944](https://github.com/keycloak/keycloak/pull/55944) Report a database failure during client authentication as a server error | Authentication | ![Open](https://img.shields.io/badge/-Open-2da44e?style=flat-square) |
 | ⚙️ [Camunda](https://github.com/camunda/camunda) | [#71485](https://github.com/camunda/camunda/pull/71485) Initialize the output collection when an ad-hoc sub-process starts via a start instruction | Workflow engine | ![Open](https://img.shields.io/badge/-Open-2da44e?style=flat-square) |
+| 🔀 [Ottoflow](https://github.com/nirmata/ottoflow) | [#352](https://github.com/nirmata/ottoflow/pull/352) Add `resourceVersion` to the binding deletes that recreate on roleRef drift | Controller | ![Open](https://img.shields.io/badge/-Open-2da44e?style=flat-square) |
+| 🔀 [Ottoflow](https://github.com/nirmata/ottoflow) | [#349](https://github.com/nirmata/ottoflow/pull/349) Unwrap CEL optionals in step outputs so checkpoints keep saving | Executor | ![Open](https://img.shields.io/badge/-Open-2da44e?style=flat-square) |
+| 🔀 [Ottoflow](https://github.com/nirmata/ottoflow) | [#348](https://github.com/nirmata/ottoflow/pull/348) Keep integer outputs as `int64` for value, waitForCallback and workflowRef steps | Executor | ![Open](https://img.shields.io/badge/-Open-2da44e?style=flat-square) |
+| 🧾 [ERPGulf e-invoice](https://github.com/ERPGulf/einvoice_erpgulf) | [#38](https://github.com/ERPGulf/einvoice_erpgulf/pull/38) Fall back to payment means code 1 when none is set | Suntech adapter | ![Open](https://img.shields.io/badge/-Open-2da44e?style=flat-square) |
+| 🧾 [ERPGulf e-invoice](https://github.com/ERPGulf/einvoice_erpgulf) | [#37](https://github.com/ERPGulf/einvoice_erpgulf/pull/37) Let the latest status-log event decide the reporting status | Marmin adapter | ![Open](https://img.shields.io/badge/-Open-2da44e?style=flat-square) |
+| 🧾 [ERPGulf e-invoice](https://github.com/ERPGulf/einvoice_erpgulf) | [#36](https://github.com/ERPGulf/einvoice_erpgulf/pull/36) Send type code 81 for out-of-scope credit notes in Marmin and Flick adapters | UAE adapters | ![Open](https://img.shields.io/badge/-Open-2da44e?style=flat-square) |
+| 📊 [Dagboard](https://github.com/micro-quant/dagboard) | [#547](https://github.com/micro-quant/dagboard/pull/547) Describe a brick whose parameters are keyword-only | bridge-core | ![Open](https://img.shields.io/badge/-Open-2da44e?style=flat-square) |
+| 📊 [Dagboard](https://github.com/micro-quant/dagboard) | [#437](https://github.com/micro-quant/dagboard/pull/437) Say what to write for a dict hint whose keys aren't text | bridge-core | ![Open](https://img.shields.io/badge/-Open-2da44e?style=flat-square) |
+| 📊 [Dagboard](https://github.com/micro-quant/dagboard) | [#436](https://github.com/micro-quant/dagboard/pull/436) Say that a `Tuple` return type isn't supported, and what to return instead | bridge-core | ![Open](https://img.shields.io/badge/-Open-2da44e?style=flat-square) |
 
 ## 📦 Featured projects
 
@@ -61,6 +75,7 @@ Full-stack application that extracts skills from a resume, searches job portals,
 ## 🎯 Currently
 
 - 🔌 Contributing to MCP support in LangChain4j and Spring AI
+- 🛠️ Waiting on reviews for open PRs in Spring AI, Keycloak, Camunda and more
 - 📚 Learning Spring microservices
 
 <p align="center">
